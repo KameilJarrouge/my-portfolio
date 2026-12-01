@@ -45,6 +45,7 @@ const SECTIONS = [
       { title: "Redis" },
       { title: "SQLite", icon: <SQLiteIcon /> },
       { title: "MySQL", icon: <MySQLIcon /> },
+      { title: "PostgreSQL", icon: <MySQLIcon /> },
     ],
   },
   {

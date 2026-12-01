@@ -1,7 +1,7 @@
 const experience = [
   {
     company: "iGaming startup (confidential)",
-    role: "Backend Engineer",
+    role: "Senior Backend Engineer",
     place: "Remote",
     period: "Oct 2025 – Sep 2026",
     // note: "The company can’t be named. A reference from my team lead is available on request.",

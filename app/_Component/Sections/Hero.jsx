@@ -52,14 +52,14 @@ function Hero() {
         <a href="mailto:kamiljarrougedev@gmail.com" className="hover:underline">
           Email
         </a>
-        <a
+        {/* <a
           href="/Kamil_Jarrouj_CV.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:underline"
         >
           CV
-        </a>
+        </a> */}
       </nav>
     </section>
   );

@@ -40,14 +40,14 @@ function Contact() {
           >
             LinkedIn
           </a>
-          <a
+          {/* <a
             href="/Kamil_Jarrouj_CV.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className={linkClass}
           >
             CV
-          </a>
+          </a> */}
         </div>
       </div>
     </section>

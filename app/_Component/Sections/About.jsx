@@ -120,7 +120,7 @@ function About() {
         </div>
 
         {/* CV */}
-        <div id="CV" className="flex flex-col gap-3 scroll-mt-16">
+        {/* <div id="CV" className="flex flex-col gap-3 scroll-mt-16">
           <h3 className="text-xl font-semibold">CV</h3>
           <div>
             <a
@@ -132,7 +132,7 @@ function About() {
               Download CV (PDF)
             </a>
           </div>
-        </div>
+        </div> */}
 
         {/* Pointer */}
         <p className="text-sm text-gray-500 dark:text-gray-400">
